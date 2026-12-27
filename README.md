@@ -10,7 +10,7 @@ Sign in with your own IPTV provider and start watching. Free, with no ads and no
 <p align="center"><a href="https://github.com/Proxy222/iptv-player-android-releases/raw/main/tv.apk"><img src="download.svg" alt="Download for Android TV" height="52"></a></p>
 
 <p align="center">
-Version 0.1.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
+Version 0.2.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
 <b>Downloader code: 4934873</b>
 </p>
 
@@ -34,7 +34,9 @@ Version 0.1.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 4. When it asks, allow Downloader to install apps, then choose **Install**.
 5. Open **IPTV Player** and sign in with the server address, username and password from your provider.
 
-**To update later,** repeat steps 3 and 4 with the same code. It installs over the old version and you stay signed in.
+**To update later,** choose **Update to…** above the channel groups. It appears when there is a newer version, and you stay signed in. The first time, Android asks you to allow installs from IPTV Player and may then close the app: open it and choose the update again.
+
+**Coming from version 0.1.0?** It can't update itself yet, so repeat steps 3 and 4 once with the same code.
 
 ## What it can do today
 
@@ -44,6 +46,8 @@ Version 0.1.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 - **Browse by group**, with a small live picture beside the channel list.
 - **Watch live TV full screen** and change channel without going back to the list.
 - **Reconnects by itself** after a dropout, and notices when the picture freezes.
+- **Handles very long channel lists** without using much memory.
+- **Updates from inside the app.**
 - **Uses one provider connection at a time**, so it suits subscriptions that allow a single device. Leaving the app frees the connection.
 
 ### Remote control
@@ -62,7 +66,7 @@ Version 0.1.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 
 ## Good to know
 
-This is the **first test version**. It was tested mostly on simulated TVs, so expect some rough edges. If a channel doesn't play, try another one first: that shows whether it's the channel or the app.
+This is an **early test version**. It was tested mostly on simulated TVs, so expect some rough edges. If a channel doesn't play, try another one first: that shows whether it's the channel or the app.
 
 ## Coming next
 
@@ -72,7 +76,7 @@ These are planned and **not in the app yet**:
 - Search, and typing a channel number
 - Movies and series
 - M3U and HDHomeRun playlists, and more than one playlist
-- Settings, and updates from inside the app
+- Settings
 
 Want all of that now? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** already has a TV guide, favourites, search, movies, series and several channels at once.
 
