@@ -28,15 +28,25 @@ Version 0.5.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 
 ## Install it on your TV
 
-1. On the TV, open **Settings > System > About** and press OK on **Android TV OS build** 7 times, until it says you're a developer. Menu names differ a little between TVs.
+1. **Turn on developer mode.** Open **Settings > System > About**, go down to **Android TV OS build** and press OK on it 7 times, until it says you're a developer. Newer Google TV devices need this before Downloader may install apps. Many older Android TVs don't, so if you can't find it, go on with step 2.
 2. Install **Downloader** (by AFTVnews) from the Play Store and open it.
 3. Type the code **4934873** and choose **Go**.
-4. When it asks, allow Downloader to install apps, then choose **Install**.
+4. When the TV asks, choose **Settings**, turn on **Downloader** and press **Back**. Then choose **Install**.
 5. Open **IPTV Player** and sign in with the server address, username and password from your provider.
+
+Menu names differ a little between TVs.
+
+<details>
+<summary><b>It won't install?</b></summary>
+
+- **"Unknown sources is disabled", or Downloader isn't in the list:** developer mode isn't on yet. Do step 1 again, then step 3.
+- **You closed the question by accident:** open **Settings > Apps > Security & restrictions > Unknown sources** and turn on **Downloader** there.
+- **"Blocked by Play Protect":** Google shows this for some apps that don't come from the Play Store. If you downloaded the app with the code above, choose **Details > Install anyway**.
+</details>
 
 **To update later,** choose **Update to…**. It appears in the menu on the left when there is a newer version (in 0.2.0: above the channel groups), and you stay signed in. The first time, Android asks you to allow installs from IPTV Player and may then close the app: open it and choose the update again.
 
-**Coming from version 0.1.0?** It can't update itself yet, so repeat steps 3 and 4 once with the same code.
+**Still on version 0.1.0?** It can't update itself, so repeat steps 3 and 4 once with the same code.
 
 ## What it can do today
 
@@ -55,7 +65,9 @@ Version 0.5.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 - **Updates from inside the app.**
 - **Uses one provider connection at a time**, so it suits subscriptions that allow a single device. Leaving the app frees the connection.
 
-![Search with the letters on the screen and the channels it found](screenshots/search.jpg)
+![Full-screen live TV with what's on now and next](screenshots/full-screen.jpg)
+
+![Search with the letters on the screen, and the channels and programmes it found](screenshots/search.jpg)
 
 ![Movies with posters, ratings and categories](screenshots/movies.jpg)
 
@@ -88,19 +100,20 @@ Version 0.5.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 
 ## Good to know
 
-This is an **early test version**. It was tested mostly on simulated TVs, so expect some rough edges. If a channel doesn't play, try another one first: that shows whether it's the channel or the app.
+This is an **early test version**. It is tested on simulated TVs and in use on a real Sony Android TV, so on other devices expect some rough edges. If a channel doesn't play, try another one first: that shows whether it's the channel or the app.
 
 ## Coming next
 
 These are planned and **not in the app yet**:
 
-- More than one playlist, and M3U and HDHomeRun playlists
+- More than one playlist, and M3U playlists
 - Several channels at once
+- A phone version
 
-Want all of that now? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** already has more playlists and several channels at once.
+Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** already has more playlists, M3U and several channels at once.
 
 ## Disclaimer
 
 IPTV Player is a media player only. It does not provide, host, sell or link to any channels, streams or subscriptions. You are responsible for making sure you have the right to watch what you add to it. The software is provided "as is", without warranty of any kind.
 
-<sub>The pictures use made-up channels, movies and shows. Film images: Big Buck Bunny, © Blender Foundation, <a href="https://peach.blender.org">peach.blender.org</a>, CC BY 3.0.</sub>
+<sub>The pictures use made-up channels, movies and shows. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
