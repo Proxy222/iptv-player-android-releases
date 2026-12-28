@@ -10,7 +10,7 @@ Sign in with your own IPTV provider and start watching. Free, with no ads and no
 <p align="center"><a href="https://github.com/Proxy222/iptv-player-android-releases/raw/main/tv.apk"><img src="download.svg" alt="Download for Android TV" height="52"></a></p>
 
 <p align="center">
-Version 0.5.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
+Version 0.6.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
 <b>Downloader code: 4934873</b>
 </p>
 
@@ -32,7 +32,7 @@ Version 0.5.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 2. Install **Downloader** (by AFTVnews) from the Play Store and open it.
 3. Type the code **4934873** and choose **Go**.
 4. When the TV asks, choose **Settings**, turn on **Downloader** and press **Back**. Then choose **Install**.
-5. Open **IPTV Player** and sign in with the server address, username and password from your provider.
+5. Open **IPTV Player** and sign in with the server address, username and password from your provider, or choose **M3U link**.
 
 Menu names differ a little between TVs.
 
@@ -51,6 +51,7 @@ Menu names differ a little between TVs.
 ## What it can do today
 
 - **TV guide** with what's on now and later, channel logos and a small live picture.
+- **Live TV keeps playing** in a small picture while you look at movies or settings. You choose its corner and size.
 - **Search** for channels by name, number or group, for programmes, and for movies and shows. The letters are on the screen, so the arrows and OK are all you need.
 - **Channel numbers.** If your remote has number keys, type a number to go to that channel.
 - **Favourites and groups.** Keep the channels you like together, and move or hide groups.
@@ -59,7 +60,7 @@ Menu names differ a little between TVs.
 - **Sound and subtitle languages** for movies and episodes that have them.
 - **Full-screen live TV** with what's on now and next, and a channel list on top of the picture.
 - **Settings** for starting with your last channel, buffering, reconnecting, what live TV does while you browse, and more.
-- **Sign in with your provider's Xtream login.** If you have a full M3U link with your login in it, you can put that in the server box instead. Your password is stored encrypted on the TV.
+- **As many playlists as you like:** Xtream logins and M3U links. Switch between them on the Playlists page. Each keeps its own favourites, groups, last channel and watch progress, and passwords and links are stored encrypted on the TV.
 - **Reconnects by itself** after a dropout, and notices when the picture freezes. A movie goes on from the same place.
 - **Handles very long channel lists** without using much memory.
 - **Updates from inside the app.**
@@ -82,7 +83,7 @@ Menu names differ a little between TVs.
 | **Up / Down** | Go through the channels | Change channel | Down: buttons for sound and subtitles |
 | **Left / Right** | Go through the programmes; Left also leads to the groups and the menu | Left: channel list | Skip back or forward |
 | **Number keys** | Go to that channel | Go to that channel | |
-| **Back** | | Return to the guide; the channel keeps playing | Return to the movie or show |
+| **Back** | Go to the channel that is playing | Return to the guide; the channel keeps playing | Return to the movie or show |
 
 ![The channel list over full-screen live TV](screenshots/channel-list.jpg)
 
@@ -106,11 +107,10 @@ This is an **early test version**. It is tested on simulated TVs and in use on a
 
 These are planned and **not in the app yet**:
 
-- More than one playlist, and M3U playlists
 - Several channels at once
 - A phone version
 
-Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** already has more playlists, M3U and several channels at once.
+Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** already plays several channels at once.
 
 ## Disclaimer
 
