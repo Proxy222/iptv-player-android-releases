@@ -1,6 +1,6 @@
-<p align="center"><img src="logo.png" alt="IPTV Player logo" width="112"></p>
+<p align="center"><img src="logo.png" alt="Proxy TV logo" width="112"></p>
 
-<h1 align="center">IPTV Player for Android TV</h1>
+<h1 align="center">Proxy TV for Android TV</h1>
 
 <p align="center">
 <b>Live TV with a guide, movies and shows, on your TV, with just the remote.</b><br>
@@ -10,7 +10,7 @@ Sign in with your own IPTV provider and start watching. Free, with no ads and no
 <p align="center"><a href="https://github.com/Proxy222/iptv-player-android-releases/raw/main/tv.apk"><img src="download.svg" alt="Download for Android TV" height="52"></a></p>
 
 <p align="center">
-Version 0.6.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
+Version 0.8.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
 <b>Downloader code: 4934873</b>
 </p>
 
@@ -23,6 +23,9 @@ Version 0.6.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 
 ![The TV guide with channel logos, programmes and a small live picture](screenshots/tv-guide.jpg)
 
+> [!NOTE]
+> **Proxy TV used to be called IPTV Player.** It is the same app: updating keeps your logins, favourites and settings.
+
 > [!IMPORTANT]
 > **The app comes without any channels.** It is only a player: you need your own login from an IPTV provider.
 
@@ -32,7 +35,7 @@ Version 0.6.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 2. Install **Downloader** (by AFTVnews) from the Play Store and open it.
 3. Type the code **4934873** and choose **Go**.
 4. When the TV asks, choose **Settings**, turn on **Downloader** and press **Back**. Then choose **Install**.
-5. Open **IPTV Player** and sign in with the server address, username and password from your provider, or choose **M3U link**.
+5. Open **Proxy TV** and sign in with the server address, username and password from your provider, or choose **M3U link**.
 
 Menu names differ a little between TVs.
 
@@ -44,7 +47,9 @@ Menu names differ a little between TVs.
 - **"Blocked by Play Protect":** Google shows this for some apps that don't come from the Play Store. If you downloaded the app with the code above, choose **Details > Install anyway**.
 </details>
 
-**To update later,** choose **Update to…**. It appears in the menu on the left when there is a newer version (in 0.2.0: above the channel groups), and you stay signed in. The first time, Android asks you to allow installs from IPTV Player and may then close the app: open it and choose the update again.
+**To update later,** choose **Update to…**. It appears in the menu on the left when there is a newer version (in 0.2.0: above the channel groups), and you stay signed in. The first time, Android asks you to allow installs from Proxy TV and may then close the app: open it and choose the update again.
+
+**Coming from IPTV Player?** The update changes the name and logo on your home screen. You stay signed in.
 
 **Still on version 0.1.0?** It can't update itself, so repeat steps 3 and 4 once with the same code.
 
@@ -52,6 +57,7 @@ Menu names differ a little between TVs.
 
 - **TV guide** with what's on now and later, channel logos and a small live picture.
 - **Live TV keeps playing** in a small picture while you look at movies or settings. You choose its corner and size.
+- **Multistream:** up to four live channels at once, from one playlist or several. You hear the one you are on, and one can be larger than the others. How many run smoothly depends on your TV and on what your provider allows.
 - **Search** for channels by name, number or group, for programmes, and for movies and shows. The letters are on the screen, so the arrows and OK are all you need.
 - **Channel numbers.** If your remote has number keys, type a number to go to that channel.
 - **Favourites and groups.** Keep the channels you like together, and move or hide groups.
@@ -59,22 +65,29 @@ Menu names differ a little between TVs.
 - **Continue watching.** Movies and episodes go on where you stopped, and the next episode starts by itself.
 - **Sound and subtitle languages** for movies and episodes that have them.
 - **Full-screen live TV** with what's on now and next, and a channel list on top of the picture.
+- **Nine colour themes,** the same as on Windows, and a highlight colour of your choice.
 - **Settings** for starting with your last channel, buffering, reconnecting, what live TV does while you browse, and more.
 - **As many playlists as you like:** Xtream logins and M3U links. Switch between them on the Playlists page. Each keeps its own favourites, groups, last channel and watch progress, and passwords and links are stored encrypted on the TV.
 - **Reconnects by itself** after a dropout, and notices when the picture freezes. A movie goes on from the same place.
 - **Handles very long channel lists** without using much memory.
 - **Updates from inside the app.**
-- **Uses one provider connection at a time**, so it suits subscriptions that allow a single device. Leaving the app frees the connection.
+- **Uses one provider connection at a time**, except in Multistream, so it suits subscriptions that allow a single device. Leaving the app frees the connection.
 
 ![Full-screen live TV with what's on now and next](screenshots/full-screen.jpg)
 
+![The nine themes](screenshots/themes.jpg)
+
 ![Search with the letters on the screen, and the channels and programmes it found](screenshots/search.jpg)
+
+![Multistream: four channels at once](screenshots/multistream.jpg)
 
 ![Movies with posters, ratings and categories](screenshots/movies.jpg)
 
 ![A show with its seasons and episodes](screenshots/show.jpg)
 
 ### Remote control
+
+In Multistream, the arrows choose the channel you hear, OK fills the screen with it, holding OK changes, enlarges or closes it, and Back returns to the guide.
 
 | Button | In the guide | Watching live TV | Watching a movie or episode |
 |---|---|---|---|
@@ -105,15 +118,12 @@ This is an **early test version**. It is tested on simulated TVs and in use on a
 
 ## Coming next
 
-These are planned and **not in the app yet**:
+A phone version is planned. It is **not available yet**.
 
-- Several channels at once
-- A phone version
-
-Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** already plays several channels at once.
+Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** is called Proxy TV too, with the same themes.
 
 ## Disclaimer
 
-IPTV Player is a media player only. It does not provide, host, sell or link to any channels, streams or subscriptions. You are responsible for making sure you have the right to watch what you add to it. The software is provided "as is", without warranty of any kind.
+Proxy TV is a media player only. It does not provide, host, sell or link to any channels, streams or subscriptions. You are responsible for making sure you have the right to watch what you add to it. The software is provided "as is", without warranty of any kind.
 
 <sub>The pictures use made-up channels, movies and shows. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
