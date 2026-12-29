@@ -10,7 +10,7 @@ Sign in with your own IPTV provider and start watching. Free, with no ads and no
 <p align="center"><a href="https://github.com/Proxy222/iptv-player-android-releases/raw/main/tv.apk"><img src="download.svg" alt="Download for Android TV" height="52"></a></p>
 
 <p align="center">
-Version 0.8.1 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
+Version 0.9.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
 <b>Downloader code: 4934873</b>
 </p>
 
@@ -21,7 +21,10 @@ Version 0.8.1 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 <a href="https://github.com/Proxy222/iptv-player-releases">Windows version</a>
 </p>
 
-![The TV guide with channel logos, programmes and a small live picture](screenshots/tv-guide.jpg)
+![Home, with what you were watching and your favourite channels](screenshots/home.jpg)
+
+> [!TIP]
+> **New in 0.9.0:** a new look with the menu along the top, a Home page, the cast of movies and shows with a page for every actor, more kinds of playlists, and many fixes. Your logins, favourites and settings stay when you update.
 
 > [!NOTE]
 > **Proxy TV used to be called IPTV Player.** It is the same app: updating keeps your logins, favourites and settings.
@@ -35,7 +38,7 @@ Version 0.8.1 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 2. Install **Downloader** (by AFTVnews) from the Play Store and open it.
 3. Type the code **4934873** and choose **Go**.
 4. When the TV asks, choose **Settings**, turn on **Downloader** and press **Back**. Then choose **Install**.
-5. Open **Proxy TV** and sign in with the server address, username and password from your provider, or choose **M3U link**.
+5. Open **Proxy TV** and sign in with the server address, username and password from your provider, or choose another kind of playlist, such as an **M3U link**.
 
 Menu names differ a little between TVs.
 
@@ -47,7 +50,7 @@ Menu names differ a little between TVs.
 - **"Blocked by Play Protect":** Google shows this for some apps that don't come from the Play Store. If you downloaded the app with the code above, choose **Details > Install anyway**.
 </details>
 
-**To update later,** choose **Update to…**. It appears in the menu on the left when there is a newer version (in 0.2.0: above the channel groups), and you stay signed in. The first time, Android asks you to allow installs from Proxy TV and may then close the app: open it and choose the update again.
+**To update later,** choose **Update to…**. It appears in the menu when there is a newer version (since 0.9.0 along the top, before that on the left), and you stay signed in. The first time, Android asks you to allow installs from Proxy TV and may then close the app: open it and choose the update again.
 
 **Coming from IPTV Player?** The update changes the name and logo on your home screen. You stay signed in.
 
@@ -55,23 +58,30 @@ Menu names differ a little between TVs.
 
 ## What it can do today
 
-- **TV guide** with what's on now and later, channel logos and a small live picture.
+- **Home** opens first: carry on with what you were watching, go to your favourite channels, movies and shows, and see what's new. Prefer live TV? Settings can open the app there.
+- **Live TV** shows the channels in a list over the full picture.
+- **TV guide** on a page of its own, with what's on now and later, channel logos and a small live picture.
 - **Live TV keeps playing** in a small picture while you look at movies or settings. You choose its corner and size.
 - **Multistream:** up to four live channels at once, from one playlist or several. You hear the one you are on, and one can be larger than the others. How many run smoothly depends on your TV and on what your provider allows.
 - **Search** for channels by name, number or group, for programmes, and for movies and shows. The letters are on the screen, so the arrows and OK are all you need.
 - **Channel numbers.** If your remote has number keys, type a number to go to that channel.
 - **Favourites and groups.** Keep the channels you like together, and move or hide groups.
-- **Movies and shows** with posters, categories, sorting, story and cast, seasons and episodes.
+- **Movies and shows** with posters, categories, sorting, rating, story and cast, seasons and episodes, and more like it.
+- **Actor pages.** Choose someone from the cast to read about them and see what else they were in, starting with what your playlist has. This needs a free key of your own from The Movie Database: **Settings** says where to get it. Without a key you see the names that your provider sends.
 - **Continue watching.** Movies and episodes go on where you stopped, and the next episode starts by itself.
 - **Sound and subtitle languages** for movies and episodes that have them.
 - **Full-screen live TV** with what's on now and next, and a channel list on top of the picture.
 - **Nine colour themes,** the same as on Windows, and a highlight colour of your choice.
 - **Settings** for starting with your last channel, buffering, reconnecting, what live TV does while you browse, and more.
-- **As many playlists as you like:** Xtream logins and M3U links. Switch between them on the Playlists page. Each keeps its own favourites, groups, last channel and watch progress, and passwords and links are stored encrypted on the TV.
+- **As many playlists as you like:** Xtream logins, M3U links and files, HDHomeRun tuners and Stalker portals. Stalker portals are new and have only been tried on a made-up portal, so please say how it goes with yours. Switch between them on the Playlists page. Each keeps its own favourites, groups, last channel and watch progress, and passwords, links and MAC addresses are stored encrypted on the TV.
 - **Reconnects by itself** after a dropout, and notices when the picture freezes. A movie goes on from the same place.
 - **Handles very long channel lists** without using much memory.
 - **Updates from inside the app.**
 - **Uses one provider connection at a time**, except in Multistream, so it suits subscriptions that allow a single device. Leaving the app frees the connection.
+
+![Live TV: the channel list over the picture](screenshots/live-tv.jpg)
+
+![The TV guide with channel logos, programmes and a small live picture](screenshots/tv-guide.jpg)
 
 ![Full-screen live TV with what's on now and next](screenshots/full-screen.jpg)
 
@@ -83,20 +93,18 @@ Menu names differ a little between TVs.
 
 ![Movies with posters, ratings and categories](screenshots/movies.jpg)
 
-![A show with its seasons and episodes](screenshots/show.jpg)
-
 ### Remote control
 
-In Multistream, the arrows choose the channel you hear, OK fills the screen with it, holding OK changes, enlarges or closes it, and Back returns to the guide.
+In Multistream, the arrows choose the channel you hear, OK fills the screen with it, holding OK changes, enlarges or closes it, and Back returns to live TV.
 
-| Button | In the guide | Watching live TV | Watching a movie or episode |
+| Button | In the channel list and the guide | Watching live TV | Watching a movie or episode |
 |---|---|---|---|
 | **OK** | Watch the channel | Show what's on; again for the channel list | Pause or play |
 | **Hold OK** | Add to or remove from favourites; on a group, move or hide it | Add to or remove from favourites | |
 | **Up / Down** | Go through the channels | Change channel | Down: buttons for sound and subtitles |
-| **Left / Right** | Go through the programmes; Left also leads to the groups and the menu | Left: channel list | Skip back or forward |
+| **Left / Right** | In the guide: go through the programmes. Left also leads to the groups | Left: channel list | Skip back or forward |
 | **Number keys** | Go to that channel | Go to that channel | |
-| **Back** | Go to the channel that is playing | Return to the guide; the channel keeps playing | Return to the movie or show |
+| **Back** | Go to the channel that is playing | Return to the list or the guide; the channel keeps playing | Return to the movie or show |
 
 ![The channel list over full-screen live TV](screenshots/channel-list.jpg)
 
@@ -114,13 +122,17 @@ In Multistream, the arrows choose the channel you hear, OK fills the screen with
 
 ## Good to know
 
-This is an **early test version**. It is tested on simulated TVs and in use on a real Sony Android TV, so on other devices expect some rough edges. If a channel doesn't play, try another one first: that shows whether it's the channel or the app.
+This is an **early test version**. It is tested on simulated TVs and in use on two real TVs, so on other devices expect some rough edges. If a channel doesn't play, try another one first: that shows whether it's the channel or the app.
 
 ## Coming next
 
 A phone version is planned. It is **not available yet**.
 
 Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** is called Proxy TV too, with the same themes.
+
+## Credits
+
+Cast photos and actor pages come from [The Movie Database](https://www.themoviedb.org). This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ## Disclaimer
 
