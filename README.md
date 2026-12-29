@@ -126,7 +126,7 @@ This is an **early test version**. It is tested on simulated TVs and in use on t
 
 ## Coming next
 
-A phone version is planned. It is **not available yet**.
+A sports page, profiles for everyone at home, and a phone version are planned. They are **not available yet**.
 
 Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** is called Proxy TV too, with the same themes.
 
