@@ -10,7 +10,7 @@ Sign in with your own IPTV provider and start watching. Free, with no ads and no
 <p align="center"><a href="https://github.com/Proxy222/iptv-player-android-releases/raw/main/tv.apk"><img src="download.svg" alt="Download for Android TV" height="52"></a></p>
 
 <p align="center">
-Version 0.9.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
+Version 0.10.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or newer<br>
 <b>Downloader code: 4934873</b>
 </p>
 
@@ -24,7 +24,7 @@ Version 0.9.0 (early test) &nbsp;·&nbsp; Android TV and Google TV, Android 8 or
 ![Home, with what you were watching and your favourite channels](screenshots/home.jpg)
 
 > [!TIP]
-> **New in 0.9.0:** a new look with the menu along the top, a Home page, the cast of movies and shows with a page for every actor, more kinds of playlists, and many fixes. Your logins, favourites and settings stay when you update.
+> **New in 0.10.0:** a Sports page with live scores, a calendar and the channel for each game; pausing live TV for up to 30 minutes; and a small live picture that covers nothing and can be closed. Your logins, favourites and settings stay when you update.
 
 > [!NOTE]
 > **Proxy TV used to be called IPTV Player.** It is the same app: updating keeps your logins, favourites and settings.
@@ -61,7 +61,9 @@ Menu names differ a little between TVs.
 - **Home** opens first: carry on with what you were watching, go to your favourite channels, movies and shows, and see what's new. Prefer live TV? Settings can open the app there.
 - **Live TV** shows the channels in a list over the full picture.
 - **TV guide** on a page of its own, with what's on now and later, channel logos and a small live picture.
-- **Live TV keeps playing** in a small picture while you look at movies or settings. You choose its corner and size.
+- **Pause live TV** for up to 30 minutes and go on where you were, or choose **Go live** to return to what is on now. A pause is saved in the TV's storage and removed right after you watched it. With little free space the pause is shorter, and channels that come as HLS (`.m3u8`) can only be paused briefly.
+- **Sports.** Choose your leagues and teams, and see their games with live scores, results and what is coming up. Each game says which of your channels has it, the best picture first. A **calendar** shows who your teams play each day of the month. You can hide the scores. They come from ESPN's public scoreboards, which are not an official service and may change or stop.
+- **Live TV keeps playing** in a small picture while you look at movies or settings. Press Up from the menu to reach it: OK goes back to the channel, and holding OK closes it.
 - **Multistream:** up to four live channels at once, from one playlist or several. You hear the one you are on, and one can be larger than the others. How many run smoothly depends on your TV and on what your provider allows.
 - **Search** for channels by name, number or group, for programmes, and for movies and shows. The letters are on the screen, so the arrows and OK are all you need.
 - **Channel numbers.** If your remote has number keys, type a number to go to that channel.
@@ -126,7 +128,7 @@ This is an **early test version**. It is tested on simulated TVs and in use on t
 
 ## Coming next
 
-A sports page, profiles for everyone at home, and a phone version are planned. They are **not available yet**.
+Profiles for everyone at home and a phone version are planned. They are **not available yet**.
 
 Have a PC too? The **[Windows version](https://github.com/Proxy222/iptv-player-releases)** is called Proxy TV too, with the same themes.
 
