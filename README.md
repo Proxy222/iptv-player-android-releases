@@ -60,7 +60,7 @@ Menu names differ a little between TVs.
 
 - **Home** opens first: carry on with what you were watching, go to your favourite channels, movies and shows, and see what's new. Prefer live TV? Settings can open the app there.
 - **Live TV** shows the channels in a list over the full picture.
-- **TV guide** on a page of its own, with what's on now and later, channel logos and a small live picture.
+- **TV guide** on a page of its own, with what's on now and later, channel logos and the live picture beside it.
 - **Pause live TV** for up to 30 minutes and go on where you were, or choose **Go live** to return to what is on now. A pause is saved in the TV's storage and removed right after you watched it. With little free space the pause is shorter, and channels that come as HLS (`.m3u8`) can only be paused briefly.
 - **Sports.** Choose your leagues and teams, and see their games with live scores, results and what is coming up. Each game says which of your channels has it, the best picture first. A **calendar** shows who your teams play each day of the month. You can hide the scores. They come from ESPN's public scoreboards, which are not an official service and may change or stop.
 - **Live TV keeps playing** in a small picture while you look at movies or settings. Press Up from the menu to reach it: OK goes back to the channel, and holding OK closes it.
@@ -85,7 +85,13 @@ Menu names differ a little between TVs.
 
 ![The TV guide with channel logos, programmes and a small live picture](screenshots/tv-guide.jpg)
 
+![Sports: the games of today with their scores and the channel they are on, with made-up teams](screenshots/sports.jpg)
+
+![The sports calendar: who your teams play each day of the month](screenshots/calendar.jpg)
+
 ![Full-screen live TV with what's on now and next](screenshots/full-screen.jpg)
+
+![Live TV paused, 12 minutes behind, with the button to go live](screenshots/paused.jpg)
 
 ![The nine themes](screenshots/themes.jpg)
 
@@ -94,6 +100,10 @@ Menu names differ a little between TVs.
 ![Multistream: four channels at once](screenshots/multistream.jpg)
 
 ![Movies with posters, ratings and categories](screenshots/movies.jpg)
+
+![A movie with its story and cast](screenshots/cast.jpg)
+
+![The page of an actor, with made-up people](screenshots/actor.jpg)
 
 ### Remote control
 
@@ -140,4 +150,4 @@ Cast photos and actor pages come from [The Movie Database](https://www.themovied
 
 Proxy TV is a media player only. It does not provide, host, sell or link to any channels, streams or subscriptions. You are responsible for making sure you have the right to watch what you add to it. The software is provided "as is", without warranty of any kind.
 
-<sub>The pictures use made-up channels, movies and shows. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
+<sub>The pictures use made-up channels, movies, shows, people and teams. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
